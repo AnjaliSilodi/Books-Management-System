@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-[#e4e7eb] via-[#cdd8e4] to-[#b3c9e3] text-gray-800 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-sky-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <!-- Company Logo and Name -->
+            <div class="flex items-center space-x-3">
+                <img src="https://cdn-icons-png.flaticon.com/128/8074/8074804.png" alt="Library Logo" class="w-12 h-10">
+                <h1 class="text-2xl font-semibold text-sky-700">LibraryCo</h1>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="flex items-center space-x-6">
+                <li>
+                    <a href="#" onclick='alertbox()'
+                        class="text-lg font-medium text-gray-600 hover:text-sky-600 transition duration-200 ">Books</a>
+                </li>
+                <li>
+                    <a href="login.html"
+                        class="text-lg font-medium text-sky-600 hover:text-blue-700 transition duration-200">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto flex md:flex-row items-center py-24 space-x-8 md:space-x-16">
+
+        <!-- Quote Section -->
+        <div class="w-full md:w-1/2 text-center md:text-left space-y-6 px-4">
+            <p class="text-3xl md:text-4xl font-semibold text-gray-800 lg:text-justify" style="line-height: 1.4;">
+                "A true library is a place of lasting spiritual enrichment. It is not just a warehouse of books; it is a
+                window to the soul of civilization."
+            </p>
+            <p class="text-lg mt-2 text-gray-600 text-right text-xl">- By Rabindranath Tagore</p>
+        </div>
+
+        <!-- Image Section -->
+        <div class="w-full md:w-1/2 flex justify-center md:mt-0">
+            <img src="https://i0.wp.com/thewomenslibrary.org.au/wp-content/uploads/2023/01/Herland2019_Mielamalyon-cropped-scaled.jpg?resize=1400%2C1054&ssl=1"
+                alt="Books Management" class="rounded-lg shadow-xl w-[750px] h-[550px] object-cover">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-sky-50 py-6 mt-12 shadow-inner">
+        <div class="container mx-auto text-center text-gray-600">
+            <p class="text-lg">LibraryCo 2024 | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        function alertbox() {
+            alert("Please Login to access the books")
+        };
+    </script>
+
+</body>
+
+</html>

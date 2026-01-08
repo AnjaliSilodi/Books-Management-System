@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-b from-sky-50 via-white to-sky-100 text-gray-800 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-sky-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <!-- Company Logo and Name -->
+            <div class="flex items-center space-x-3">
+                <img src="https://cdn-icons-png.flaticon.com/128/8074/8074804.png" alt="Library Logo" class="w-12 h-10">
+                <h1 class="text-2xl font-semibold text-sky-700">LibraryCo</h1>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="flex items-center space-x-6">
+                <li>
+                    <a href="index.html" class="text-lg font-medium text-sky-600 hover:text-blue-700">Home </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto flex justify-center items-center py-16 h-screen">
+        <!-- Login Form Section -->
+        <div class="w-full md:w-1/2 bg-white text-gray-800 rounded-lg shadow-xl p-8">
+            <h2 class="text-3xl font-semibold text-sky-700 mb-6 text-center">Register</h2>
+            <form action="/register" method="POST" id="registerForm">
+                <div class="mb-6">
+                    <label for="username" class="block text-lg font-medium text-gray-700">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                </div>
+
+                <div class="mb-6">
+                    <label for="email" class="block text-lg font-medium text-gray-700">Email</label>
+                    <input type="text" id="email" name="email" placeholder="Enter your email"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                </div>
+
+                <div class="mb-6">
+                    <label for="password" class="block text-lg font-medium text-gray-700">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                </div>
+
+                <div class="mb-6">
+                    <label for="role" class="block text-lg font-medium text-gray-700">Role</label>
+                    <select id="role" name="role"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                        <option value="admin">Admin</option>
+                        <option value="student">Student</option>
+                    </select>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-sky-600 text-white py-3 px-4 rounded-md hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-400">Register</button>
+            </form>
+            <h4 class="mt-10 mb-5 flex justify-center">Already registered ?</h4>
+            <a href="login.html"
+                class=" flex justify-center  py-3 px-4 bg-gray-300 hover:bg-sky-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-sky-400 ring-2 ring-gray-100 rounded-md">Login</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-sky-50 py-6 mt-12 shadow-inner">
+        <div class="container mx-auto text-center text-gray-600">
+            <p class="text-lg">LibraryCo 2024 | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        const registerForm = document.getElementById('registerForm');
+        registerForm.addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            const role = document.getElementById("role").value;
+
+            if (!username || !password || !role) {
+                alert("All the fields are required");
+            }
+            else {
+                alert("User registered successfully !....")
+
+                setTimeout(function () {
+                    registerForm.submit();
+                }, 100)
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

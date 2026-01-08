@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-b from-sky-50 via-white to-sky-100 text-gray-800 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-sky-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <!-- Company Logo and Name -->
+            <div class="flex items-center space-x-3">
+                <img src="https://cdn-icons-png.flaticon.com/128/8074/8074804.png" alt="Library Logo" class="w-12 h-10">
+                <h1 class="text-2xl font-semibold text-sky-700">LibraryCo</h1>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="flex items-center space-x-6">
+                <li>
+                    <a href="index.html" class="text-lg font-medium text-sky-600 hover:text-blue-700">Go back</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto flex justify-center items-center py-16 h-screen">
+        <!-- Login Form Section -->
+        <div class="w-full md:w-1/2 bg-white text-gray-800 rounded-lg shadow-xl p-8">
+            <h2 class="text-3xl font-semibold text-sky-700 mb-6 text-center">Login</h2>
+            <form action="/login" method="POST" id="loginForm">
+                <div class="mb-6">
+                    <label for="email" class="block text-lg font-medium text-gray-700">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                </div>
+
+                <div class="mb-6">
+                    <label for="password" class="block text-lg font-medium text-gray-700">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                </div>
+
+                <!-- <div class="mb-6">
+                    <label for="role" class="block text-lg font-medium text-gray-700">Role</label>
+                    <select id="role" name="role"
+                        class="w-full mt-2 p-3 bg-gray-100 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                        <option value="admin">Admin</option>
+                        <option value="student">Student</option>
+                    </select>
+                </div> -->
+
+                <button type="submit"
+                    class="w-full bg-sky-600 text-white py-3 px-4 rounded-md hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-400">Login</button>
+            </form>
+            <div class="flex items-center mt-6">
+                <div class="flex-grow border-t border-gray-300 "></div>
+                <span class="mx-4 text-gray-800 ">OR</span>
+                <div class="flex-grow border-t border-gray-300 "></div>
+            </div>
+            <div class="mt-4 mb-6 text-gray-800 flex justify-center">Sign in with</div>
+            <div class="flex flex-row space-x-16 justify-center">
+                <a href="/auth/google"><img src = "https://img.icons8.com/?size=100&id=17949&format=png&color=000000" alt="google-img" class="size-12 "></a>
+                <a href="/auth/facebook"><img src = "https://img.icons8.com/?size=100&id=uLWV5A9vXIPu&format=png&color=000000" alt="google-img" class="size-12 "></a>
+                <a href="/auth/twitter"><img src = "https://img.icons8.com/?size=100&id=60452&format=png&color=000000" alt="google-img" class="size-12 "></a>
+            </div>
+            <h4 class="mt-10 mb-5 flex justify-center">Haven't registered yet ?</h4>
+            <a href="register.html"
+                class="flex justify-center  py-3 px-4 bg-gray-300 hover:bg-sky-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-sky-400 ring-2 ring-gray-100 rounded-md">Register
+                here</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-sky-50 py-6 mt-12 shadow-inner">
+        <div class="container mx-auto text-center text-gray-600">
+            <p class="text-lg">LibraryCo 2024 | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        loginForm.addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const username = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            // const role = document.getElementById("role").value;
+
+            if (!email || !password) {
+                alert("All the fields are required");
+            }
+            else {
+                loginForm.submit();
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
